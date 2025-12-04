@@ -1,0 +1,214 @@
+.contactsSection {
+  background-color: #ffffff;
+  padding: 80px 5%;
+  width: 100%;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.title {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+  margin: 0 0 50px 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.contactCard {
+  background: #f8f8f8;
+  border-radius: 15px;
+  padding: 30px;
+  border: 2px solid #e5e5e5;
+  transition: all 0.3s ease;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contactCard:hover {
+  border-color: #137913;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.label {
+  color: #666666;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.value {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 20px;
+  margin-top: 5px;
+}
+
+.socialLink {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.socialLink:hover {
+  transform: translateY(-3px);
+}
+
+.socialIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.socialIcon:hover {
+  opacity: 0.8;
+}
+
+/* КАРТА ВО ВЕСЬ ЭКРАН */
+.mapContainer {
+  margin-top: 60px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 2px solid #e5e5e5;
+}
+
+.mapImage {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .title {
+    font-size: 60px;
+  }
+  
+  .value {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 992px) {
+  .contactsSection {
+    padding: 60px 20px;
+  }
+  
+  .title {
+    font-size: 52px;
+    margin-bottom: 50px;
+  }
+  
+  .row {
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .contactCard {
+    padding: 25px;
+    min-height: 90px;
+  }
+  
+  .mapImage {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 44px;
+    margin-bottom: 40px;
+  }
+  
+  .row {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+  }
+  
+  .contactCard {
+    min-height: 80px;
+    padding: 20px;
+  }
+  
+  .label {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  
+  .value {
+    font-size: 32px;
+  }
+  
+  .socialIcon {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .mapContainer {
+    margin-top: 40px;
+  }
+  
+  .mapImage {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contactsSection {
+    padding: 50px 15px;
+  }
+  
+  .title {
+    font-size: 36px;
+    margin-bottom: 35px;
+  }
+  
+  .contactCard {
+    padding: 18px;
+    min-height: 70px;
+  }
+  
+  .value {
+    font-size: 28px;
+  }
+  
+  .mapContainer {
+    margin-top: 30px;
+    border-radius: 15px;
+  }
+  
+  .mapImage {
+    height: 250px;
+  }
+}

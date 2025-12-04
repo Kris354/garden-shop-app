@@ -1,0 +1,354 @@
+/* Существующие стили для пустой корзины */
+.emptyCart {
+  padding: 40px 5%;
+  min-height: 60vh;
+}
+
+.title {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 70px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+}
+
+.emptyText {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.continueButton {
+  display: inline-block;
+  padding: 15px 40px;
+  background-color: #339933;
+  color: white;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.continueButton:hover {
+  background-color: #2d862d;
+}
+
+/* Новые стили для полной корзины */
+.cartPage {
+  padding: 40px 5%;
+  min-height: 60vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.backButton {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #666;
+  text-decoration: none;
+  padding: 8px 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.backButton:hover {
+  background-color: #f8f8f8;
+}
+
+.cartLayout {
+  display: flex;
+  gap: 40px;
+}
+
+.itemsColumn {
+  flex: 1;
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  position: relative;
+  background: white;
+}
+
+.removeBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.removeBtn:hover {
+  background-color: #f8f8f8;
+  color: #ff4444;
+}
+
+.itemImage {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  margin-right: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f8f8f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.itemImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemDetails {
+  flex: 1;
+}
+
+.itemName {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+/* ДОБАВИЛ ЦЕНУ */
+.itemPrice {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantityBtn {
+  width: 30px;
+  height: 30px;
+  background: none;
+  border: 1px solid #e5e5e5;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.quantityBtn:hover {
+  background-color: #f8f8f8;
+  border-color: #339933;
+  color: #339933;
+}
+
+.quantity {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  color: #000000;
+  min-width: 30px;
+  text-align: center;
+}
+
+/* Правая колонка - оформление (ИЗМЕНИЛ) */
+.orderColumn {
+  width: 400px; /* УВЕЛИЧИЛ */
+}
+
+.orderBox {
+  background-color: white; /* ИЗМЕНИЛ НА БЕЛЫЙ */
+  border-radius: 15px; /* УВЕЛИЧИЛ РАДИУС */
+  padding: 30px; /* УВЕЛИЧИЛ */
+  border: 2px solid #e5e5e5; /* ДОБАВИЛ РАМКУ */
+}
+
+.orderTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.orderInfo {
+  margin-bottom: 30px;
+}
+
+.orderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.orderLabel {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+.orderTotal {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px; /* УВЕЛИЧИЛ */
+  font-weight: 700;
+  color: #000000;
+}
+
+/* Форма (ИЗМЕНИЛ) */
+.orderForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* УВЕЛИЧИЛ */
+}
+
+.formInput {
+  padding: 15px; /* УВЕЛИЧИЛ */
+  border: 1px solid #e5e5e5;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px; /* УВЕЛИЧИЛ */
+  background: white;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: #339933;
+}
+
+.orderButton {
+  padding: 18px; /* УВЕЛИЧИЛ */
+  background-color: #339933;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px; /* УВЕЛИЧИЛ */
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.orderButton:hover {
+  background-color: #2d862d;
+}
+
+/* Модальное окно успеха */
+.successModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modalContent {
+  position: relative;
+  background-color: #339933;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+  z-index: 1001;
+}
+
+.modalTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.modalText {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+  .cartLayout {
+    flex-direction: column;
+  }
+  
+  .orderColumn {
+    width: 100%;
+  }
+  
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .cartItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .itemImage {
+    margin-right: 0;
+    margin-bottom: 15px;
+    width: 100%;
+    height: 200px;
+  }
+  
+  .quantityControls {
+    align-self: flex-start;
+  }
+}

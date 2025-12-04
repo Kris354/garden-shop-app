@@ -1,0 +1,379 @@
+.productsPage {
+  background-color: #ffffff;
+  padding: 80px 5%;
+  width: 100%;
+  min-height: 60vh;
+}
+
+.title {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+  margin: 0 0 50px 0;
+}
+
+.filtersPanel {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.filterLabel {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.priceInputs {
+  display: flex;
+  gap: 10px;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.priceInput {
+  width: 100px;
+  padding: 10px 15px;
+  background: transparent;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.priceInput:focus {
+  border-color: #137913;
+}
+
+.priceInput::placeholder {
+  color: #999999;
+}
+
+.checkboxWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox {
+  display: none;
+}
+
+.checkboxCustom {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #cccccc;
+  border-radius: 6px;
+  background: white;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.checkbox:checked + .checkboxCustom {
+  background: #137913;
+  border-color: #137913;
+}
+
+.checkbox:checked + .checkboxCustom::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.selectWrapper {
+  position: relative;
+}
+
+.sortSelect {
+  padding: 10px 15px;
+  padding-right: 35px;
+  background: transparent;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  min-width: 150px;
+  transition: all 0.3s ease;
+}
+
+.sortSelect:focus {
+  border-color: #137913;
+}
+
+.selectWrapper::after {
+  content: '▼';
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.productCard {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 25px;
+  position: relative;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.productCard:hover {
+  transform: translateY(-5px);
+  border-color: #137913;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.discountBadge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #137913;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+}
+
+.productName {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 20px 0;
+  line-height: 1.3;
+  min-height: 44px;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: auto;
+}
+
+.currentPrice {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.oldPrice {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  color: #888;
+  text-decoration: line-through;
+  font-weight: 500;
+}
+
+/* Адаптивность */
+@media (max-width: 1400px) {
+  .productsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1200px) {
+  .title {
+    font-size: 60px;
+  }
+  
+  .filtersPanel {
+    gap: 40px;
+  }
+  
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .imageWrapper {
+    height: 220px;
+  }
+}
+
+@media (max-width: 992px) {
+  .productsPage {
+    padding: 60px 20px;
+  }
+  
+  .title {
+    font-size: 52px;
+    margin-bottom: 40px;
+  }
+  
+  .filtersPanel {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 0;
+  }
+  
+  .filterGroup {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .priceInputs {
+    gap: 15px;
+  }
+  
+  .productsGrid {
+    gap: 25px;
+  }
+  
+  .imageWrapper {
+    height: 200px;
+  }
+  
+  .currentPrice {
+    font-size: 26px;
+  }
+  
+  .oldPrice {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 44px;
+    margin-bottom: 35px;
+  }
+  
+  .filterLabel {
+    font-size: 18px;
+  }
+  
+  .priceInput {
+    width: 90px;
+    padding: 8px 12px;
+  }
+  
+  .sortSelect {
+    min-width: 130px;
+    padding: 8px 12px;
+    padding-right: 30px;
+  }
+  
+  .productsGrid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .imageWrapper {
+    height: 240px;
+  }
+  
+  .productName {
+    font-size: 17px;
+  }
+  
+  .currentPrice {
+    font-size: 24px;
+  }
+  
+  .oldPrice {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .productsPage {
+    padding: 50px 15px;
+  }
+  
+  .title {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+  
+  .filtersPanel {
+    gap: 20px;
+  }
+  
+  .priceInputs {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .priceInput {
+    width: 120px;
+  }
+  
+  .productCard {
+    padding: 20px;
+  }
+  
+  .imageWrapper {
+    height: 220px;
+  }
+}
+
+/* ContactsSection будет подключаться из своего модульного CSS */

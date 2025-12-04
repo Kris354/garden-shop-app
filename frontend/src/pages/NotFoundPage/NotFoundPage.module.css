@@ -1,0 +1,81 @@
+.notFoundPage {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 5%;
+}
+
+.content {
+  text-align: center;
+}
+
+.errorCode {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 230px;
+  font-weight: 800;
+  color: #339933;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 3px 3px 0 rgba(51, 153, 51, 0.2);
+}
+
+.errorTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #000000;
+  margin: 10px 0 15px 0;
+}
+
+.errorMessage {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.homeButton {
+  display: inline-block;
+  padding: 15px 40px;
+  background-color: #339933;
+  color: white;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.homeButton:hover {
+  background-color: #2d862d;
+}
+
+@media (max-width: 768px) {
+  .errorCode {
+    font-size: 120px;
+  }
+  
+  .errorTitle {
+    font-size: 30px;
+  }
+  
+  .errorMessage {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .errorCode {
+    font-size: 100px;
+  }
+  
+  .errorTitle {
+    font-size: 24px;
+  }
+}
